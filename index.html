@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy for loafly</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fffaf3;
+      --card: #ffffff;
+      --text: #2a1d15;
+      --muted: #6b5648;
+      --border: #2a1d15;
+      --accent: #e3a018;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1b1613;
+        --card: #241e1a;
+        --text: #f7efe6;
+        --muted: #cbbba8;
+        --border: #8a7566;
+        --accent: #e3a018;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      background-color: var(--bg);
+      color: var(--text);
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background-color: var(--card);
+      border: 2px solid var(--border);
+      box-shadow: 4px 4px 0 var(--border);
+      border-radius: 12px;
+      padding: 2rem 2rem 2.5rem;
+    }
+
+    header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.9rem;
+      line-height: 1.2;
+    }
+
+    .effective-date {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    h2 {
+      margin: 1.75rem 0 0.6rem;
+      font-size: 1.25rem;
+      line-height: 1.3;
+    }
+
+    p {
+      margin: 0.6rem 0;
+    }
+
+    ul {
+      margin: 0.5rem 0 0.75rem;
+      padding-left: 1.4rem;
+    }
+
+    li {
+      margin-bottom: 0.4rem;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 0.12em 0.35em;
+      border-radius: 4px;
+      background: rgba(227, 160, 24, 0.15);
+    }
+
+    .contact-box {
+      margin-top: 0.75rem;
+      padding: 1rem 1.2rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background-color: var(--bg);
+    }
+
+    a {
+      color: var(--text);
+      text-decoration: underline;
+      text-decoration-color: var(--accent);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 2px;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 1.25rem 1.2rem 1.75rem;
+        box-shadow: 3px 3px 0 var(--border);
+      }
+
+      h1 {
+        font-size: 1.55rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Privacy Policy for loafly</h1>
+      <p class="effective-date"><strong>Effective date:</strong> December 22, 2026</p>
+    </header>
+
+    <p>
+      This Privacy Policy explains how <strong>loafly</strong> ("the App"), developed under the name
+      <strong>angimint</strong> ("we", "us"), handles information when you use the application.
+    </p>
+
+    <h2>1. Summary</h2>
+    <ul>
+      <li><strong>Offline-first:</strong> Version 1 of loafly runs locally on your device without remote servers or cloud backends.</li>
+      <li><strong>No accounts:</strong> You do not need to create an account or sign in to use the App.</li>
+      <li><strong>No ads, analytics, or third-party crash SDKs:</strong> Version 1 does not include advertising SDKs, analytics SDKs, or third-party crash-reporting SDKs.</li>
+      <li><strong>No external data transmission by the App:</strong> We do not operate backend servers that collect, sell, or share your baking data.</li>
+    </ul>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <p>
+      All data you create or configure in loafly is stored locally on your device (such as in the App's internal
+      <code>SQLDelight</code> database), inaccessible to other apps:
+    </p>
+    <ul>
+      <li><strong>Recipes:</strong> Recipe titles, descriptions, notes, tags, bread shapes, favorite flags, ingredients, steps, durations, temperatures, and ingredient groups.</li>
+      <li><strong>Baking Sessions &amp; Timers:</strong> Active or scheduled bake state, scale factor, current step, timer timestamps, and step start times.</li>
+      <li><strong>App Preferences:</strong> Unit system (Metric/Imperial), hydration display toggle, keep-screen-on preference, auto-advance preference, and night-hours settings.</li>
+    </ul>
+    <p>
+      This information is used solely to provide core baking features (recipe management, baker's math, bake scheduling, and timers).
+    </p>
+
+    <h2>3. Permissions and Device Features Used</h2>
+    <p>Depending on your platform and settings, the App uses only local device capabilities:</p>
+    <ul>
+      <li><strong>Notifications &amp; Exact Alarms (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>):</strong> Used locally to alert you when a baking timer finishes or a scheduled bake step is due.</li>
+      <li><strong>Boot / Package Restore (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Used on Android to re-schedule your local timer alerts after a device restart or app update so pending alerts are not lost.</li>
+      <li><strong>Keep Screen Awake:</strong> Used optionally while Baking Mode is active if enabled in your settings.</li>
+    </ul>
+    <p>
+      We do <strong>not</strong> request access to your contacts, precise location, camera, microphone, or photo library in version 1.
+    </p>
+
+    <h2>4. Data Retention and Deletion</h2>
+    <p>Your data remains on your device unless removed:</p>
+    <ul>
+      <li>You can delete individual recipes inside the App.</li>
+      <li>Clearing the App's storage in your device settings or uninstalling the App removes local App data (if device-level OS backups are enabled, your system backup settings control whether backups retain app data).</li>
+    </ul>
+
+    <h2>5. Future Updates</h2>
+    <p>
+      If future versions of loafly introduce paid subscriptions, analytics, crash-reporting SDKs, or cloud/remote features,
+      we will update this Privacy Policy and any corresponding store disclosures before those features go live.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>If you have questions about this Privacy Policy, please contact:</p>
+    <div class="contact-box">
+      <strong>angimint</strong><br />
+      Email: <a href="mailto:angimint07@gmail.com">angimint07@gmail.com</a>
+    </div>
+  </main>
+</body>
+</html>
